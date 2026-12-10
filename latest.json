@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-09T18:12:35.293831",
+    "last_updated": "2026-12-10T07:38:05.208355",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.112"
@@ -124,7 +124,7 @@
       "rhr": {
         "status": "unavailable",
         "value": null,
-        "baseline_7d": 86,
+        "baseline_7d": 80.6,
         "delta_bpm": null
       },
       "sleep": {
@@ -162,7 +162,7 @@
   "history": {
     "available": true,
     "last_generated": "2026-12-07",
-    "age_days": 2,
+    "age_days": 3,
     "total_months": 35,
     "history_confidence": "high"
   },
@@ -200,11 +200,11 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 3.19,
-      "atl": 8.57,
-      "tsb": -5.38,
-      "ramp_rate": 0.87,
-      "fitness_source": "From Intervals.icu API (reflects completed workouts)"
+      "ctl": 3.12,
+      "atl": 7.43,
+      "tsb": -4.31,
+      "ramp_rate": 0.85,
+      "fitness_source": "Decayed from yesterday (today's planned workouts not yet completed)"
     },
     "thresholds": {
       "eftp": 84.4,
@@ -247,7 +247,7 @@
           "unit": "kg"
         }
       },
-      "resting_hr": 82,
+      "resting_hr": 59,
       "hrv": null,
       "sleep_quality": null,
       "sleep_hours": null,
@@ -284,9 +284,9 @@
     "recovery_index": null,
     "recovery_index_yesterday": null,
     "hrv_baseline_7d": null,
-    "rhr_baseline_7d": 86,
+    "rhr_baseline_7d": 80.6,
     "hrv_baseline_28d": null,
-    "rhr_baseline_28d": 87.6,
+    "rhr_baseline_28d": 84,
     "latest_hrv": null,
     "latest_rhr": null,
     "acwr": 4.0,
@@ -406,12 +406,12 @@
       "power_curve_delta": {
         "window_days": 28,
         "current_window": {
-          "start": "2026-11-12",
-          "end": "2026-12-09"
+          "start": "2026-11-13",
+          "end": "2026-12-10"
         },
         "previous_window": {
-          "start": "2026-10-15",
-          "end": "2026-11-11"
+          "start": "2026-10-16",
+          "end": "2026-11-12"
         },
         "anchors": null,
         "rotation_index": null,
@@ -420,12 +420,12 @@
       "hr_curve_delta": {
         "window_days": 28,
         "current_window": {
-          "start": "2026-11-12",
-          "end": "2026-12-09"
+          "start": "2026-11-13",
+          "end": "2026-12-10"
         },
         "previous_window": {
-          "start": "2026-10-15",
-          "end": "2026-11-11"
+          "start": "2026-10-16",
+          "end": "2026-11-12"
         },
         "anchors": null,
         "rotation_index": null,
@@ -435,22 +435,23 @@
         "note": "No sustainability data available.",
         "window": {
           "days": 42,
-          "start": "2026-10-29",
-          "end": "2026-12-09"
+          "start": "2026-10-30",
+          "end": "2026-12-10"
         }
       },
       "dfa_a1_profile": null
     },
     "consistency_index": 0.0,
     "consistency_details": {
-      "planned_days": 4,
+      "planned_days": 5,
       "completed_days": 0,
       "matched_days": 0,
       "planned_dates": [
         "2026-12-04",
         "2026-12-05",
         "2026-12-07",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-10"
       ],
       "completed_dates": []
     },
@@ -472,8 +473,8 @@
           "current_week_hard_days_total": 1,
           "race_proximity": null,
           "next_week_load": null,
-          "plan_coverage_current_week": 2.0,
-          "plan_coverage_next_week": 3.0
+          "plan_coverage_current_week": 4.0,
+          "plan_coverage_next_week": 8.0
         },
         "data_quality": "good",
         "stream_agreement": null
@@ -506,13 +507,13 @@
     "p_max": 272,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-09T18:12:35.293029",
+    "calculation_timestamp": "2026-12-10T07:38:05.207718",
     "data_quality": {
       "hrv_data_points": 0,
-      "rhr_data_points": 4,
+      "rhr_data_points": 5,
       "activities_7d": 4,
       "activities_28d": 4,
-      "planned_workouts_7d": 5,
+      "planned_workouts_7d": 7,
       "ftp_history_days": {
         "indoor": 0,
         "outdoor": 0
@@ -825,48 +826,6 @@
   ],
   "wellness_data": [
     {
-      "date": "2026-12-03",
-      "weight_kg": null,
-      "display": {
-        "weight": null
-      },
-      "resting_hr": null,
-      "hrv_rmssd": null,
-      "hrv_sdnn": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
-      "sleep_quality": null,
-      "sleep_score": null,
-      "mental_energy": null,
-      "avg_sleeping_hr": null,
-      "vo2max": null,
-      "fatigue": null,
-      "soreness": null,
-      "stress": null,
-      "mood": null,
-      "motivation": null,
-      "injury": null,
-      "hydration": null,
-      "spO2": null,
-      "blood_glucose": null,
-      "systolic": null,
-      "diastolic": null,
-      "baevsky_si": null,
-      "lactate": null,
-      "respiration": null,
-      "body_fat_pct": null,
-      "abdomen_cm": null,
-      "steps": null,
-      "hydration_volume_l": null,
-      "kcal_consumed": null,
-      "carbohydrates_g": null,
-      "protein_g": null,
-      "fat_g": null,
-      "menstrual_phase": null,
-      "menstrual_phase_predicted": null,
-      "readiness": null
-    },
-    {
       "date": "2026-12-04",
       "weight_kg": null,
       "display": {
@@ -1082,6 +1041,48 @@
       "display": {
         "weight": null
       },
+      "resting_hr": 59,
+      "hrv_rmssd": null,
+      "hrv_sdnn": null,
+      "sleep_hours": null,
+      "sleep_formatted": null,
+      "sleep_quality": null,
+      "sleep_score": null,
+      "mental_energy": null,
+      "avg_sleeping_hr": null,
+      "vo2max": null,
+      "fatigue": null,
+      "soreness": null,
+      "stress": null,
+      "mood": null,
+      "motivation": null,
+      "injury": null,
+      "hydration": null,
+      "spO2": null,
+      "blood_glucose": null,
+      "systolic": null,
+      "diastolic": null,
+      "baevsky_si": null,
+      "lactate": null,
+      "respiration": null,
+      "body_fat_pct": null,
+      "abdomen_cm": null,
+      "steps": 13,
+      "hydration_volume_l": null,
+      "kcal_consumed": null,
+      "carbohydrates_g": null,
+      "protein_g": null,
+      "fat_g": null,
+      "menstrual_phase": null,
+      "menstrual_phase_predicted": null,
+      "readiness": null
+    },
+    {
+      "date": "2026-12-10",
+      "weight_kg": null,
+      "display": {
+        "weight": null
+      },
       "resting_hr": null,
       "hrv_rmssd": null,
       "hrv_sdnn": null,
@@ -1134,6 +1135,19 @@
       "description": "Warmup\n- 10m Z1 pace\n\nMain 6x\n- 2m Z3 pace\n- 2m Z1 pace\n\nCooldown\n- 8m Z1 pace"
     },
     {
+      "id": 166645683,
+      "date": "2026-12-10",
+      "name": "Corrida Z2 + acelera\u00e7\u00f5es",
+      "type": "NOTE",
+      "sport_type": null,
+      "planned_tss": null,
+      "duration_hours": 0.0,
+      "duration_formatted": "0s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description": "Substitui os intervalos curtos. A FC manda, n\u00e3o o ritmo: se passar de 150, abranda ou caminha.\n\nAquecimento\n- 5 min de trote muito leve\n\nPrincipal\n- Corrida \u2014 30 min \u2014 Z2, FC 135-150, ~6:45-7:00/km\n\nAcelera\u00e7\u00f5es \u00b7 6 rondas\n- Corrida \u2014 6\u00d720 s \u2014 r\u00e1pido controlado, n\u00e3o sprint\n- 75 s a caminhar"
+    },
+    {
       "id": 164237689,
       "date": "2026-12-12",
       "name": "For\u00e7a corpo inteiro B",
@@ -1145,6 +1159,32 @@
       "workout_summary": null,
       "has_terrain": false,
       "description": "Mant\u00e9m 3 reps na reserva.\n\nAquecimento\n- 8 min de mobilidade e cardio leve\n\nPrincipal\n- Afundos \u2014 3\u00d78 \u2014 por perna\n- Press de ombros \u2014 3\u00d710\n- Puxada na polia \u2014 3\u00d710\n- Hip thrust \u2014 3\u00d712\n- Prancha com toque no ombro \u2014 3\u00d710"
+    },
+    {
+      "id": 166645685,
+      "date": "2026-12-12",
+      "name": "For\u00e7a corpo inteiro B",
+      "type": "NOTE",
+      "sport_type": null,
+      "planned_tss": null,
+      "duration_hours": 0.0,
+      "duration_formatted": "0s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description": "Aquecimento\n- 8 min de mobilidade de anca e ombros + 2 s\u00e9ries leves do primeiro exerc\u00edcio\n\nPrincipal\n- Hip thrust \u2014 3\u00d710 \u00b7 40 kg\n- Press de ombros \u2014 3\u00d710 \u00b7 12 kg \u2014 kg por halter\n- Puxada na polia \u2014 3\u00d710 \u00b7 moderada, 2 reps em reserva\n- Afundos \u2014 3\u00d78 \u00b7 10 kg \u2014 8 por perna, kg por halter\n\nCore \u00b7 2 rondas \u00b7 descanso 45 s\n- Dead bug \u2014 2\u00d710\n- Prancha lateral \u2014 2\u00d730 s \u2014 30 s de cada lado"
+    },
+    {
+      "id": 166645688,
+      "date": "2026-12-14",
+      "name": "Corrida Z2 + mobilidade",
+      "type": "NOTE",
+      "sport_type": null,
+      "planned_tss": null,
+      "duration_hours": 0.0,
+      "duration_formatted": "0s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description": "Principal\n- Corrida \u2014 35 min \u2014 Z2, FC 135-150; caminha nas subidas se for preciso\n\nMobilidade\n- 10 min: g\u00e9meos, flexores da anca, isquiotibiais, gl\u00fateo"
     },
     {
       "id": 164237691,
@@ -1160,6 +1200,19 @@
       "description": "Warmup\n- 5m Z1 pace\n\nMain\n- 25m Z2 pace\n\nCooldown\n- 5m Z1 pace"
     },
     {
+      "id": 166645689,
+      "date": "2026-12-15",
+      "name": "Esta\u00e7\u00f5es Hyrox t\u00e9cnica",
+      "type": "NOTE",
+      "sport_type": null,
+      "planned_tss": null,
+      "duration_hours": 0.0,
+      "duration_formatted": "0s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description": "Intensidade controlada: tens de conseguir falar entre esta\u00e7\u00f5es. Nada de chegar aos 180 bpm como a 08/12.\n\nAquecimento\n- 8 min de remo/SkiErg leve + mobilidade\n\nCircuito \u00b7 3 rondas \u00b7 descanso 2 min\n- SkiErg \u2014 3\u00d7250 m \u2014 ritmo confort\u00e1vel\n- Wall balls \u2014 3\u00d712\n- Sled push \u2014 3\u00d715 m \u00b7 leve, foco na t\u00e9cnica\n- Remo \u2014 3\u00d7250 m \u2014 ritmo confort\u00e1vel\n\nVolta \u00e0 calma\n- 5 min a caminhar + alongamentos"
+    },
+    {
       "id": 164237693,
       "date": "2026-12-17",
       "name": "For\u00e7a A (progress\u00e3o leve)",
@@ -1170,7 +1223,20 @@
       "duration_formatted": "55m",
       "workout_summary": null,
       "has_terrain": false,
-      "description_preview": "Sobe 2-5% a carga s\u00f3 se mantiveres as 3 reps na reserva.\nAquecimento\n- 8 min de mobilidade e cardio leve"
+      "description": "Sobe 2-5% a carga s\u00f3 se mantiveres as 3 reps na reserva.\n\nAquecimento\n- 8 min de mobilidade e cardio leve\n\nPrincipal\n- Goblet squat \u2014 4\u00d710\n- Remada com halteres \u2014 3\u00d710\n- Flex\u00f5es \u2014 3\u00d78\n- RDL \u2014 4\u00d710\n- Farmer carry \u2014 3\u00d740 m"
+    },
+    {
+      "id": 166645691,
+      "date": "2026-12-17",
+      "name": "Corrida Z2 + acelera\u00e7\u00f5es",
+      "type": "NOTE",
+      "sport_type": null,
+      "planned_tss": null,
+      "duration_hours": 0.0,
+      "duration_formatted": "0s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description": "Aquecimento\n- 5 min de trote muito leve\n\nPrincipal\n- Corrida \u2014 30 min \u2014 Z2, FC 135-150\n\nAcelera\u00e7\u00f5es \u00b7 6 rondas\n- Corrida \u2014 6\u00d720 s \u2014 r\u00e1pido controlado\n- 75 s a caminhar"
     },
     {
       "id": 164237694,
@@ -1186,6 +1252,45 @@
       "description_preview": "Ritmo convers\u00e1vel, sem competir.\nAquecimento\n- 10 min de cardio leve e mobilidade"
     },
     {
+      "id": 166645693,
+      "date": "2026-12-19",
+      "name": "For\u00e7a corpo inteiro A",
+      "type": "NOTE",
+      "sport_type": null,
+      "planned_tss": null,
+      "duration_hours": 0.0,
+      "duration_formatted": "0s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "Pequena progress\u00e3o sobre 05/12 (esfor\u00e7o 6/10): sobe a carga e baixa as reps.\nAquecimento\n- 8 min de mobilidade + 2 s\u00e9ries leves de goblet squat"
+    },
+    {
+      "id": 166645695,
+      "date": "2026-12-20",
+      "name": "Corrida Z2 opcional",
+      "type": "NOTE",
+      "sport_type": null,
+      "planned_tss": null,
+      "duration_hours": 0.0,
+      "duration_formatted": "0s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "S\u00f3 se estiveres sem dores. Se houver d\u00favida, troca por 30 min a caminhar.\nPrincipal\n- Corrida \u2014 30 min \u2014 Z2, FC 135-150"
+    },
+    {
+      "id": 166645698,
+      "date": "2026-12-21",
+      "name": "Corrida Z2",
+      "type": "NOTE",
+      "sport_type": null,
+      "planned_tss": null,
+      "duration_hours": 0.0,
+      "duration_formatted": "0s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "Principal\n- Corrida \u2014 40 min \u2014 Z2, FC 135-150"
+    },
+    {
       "id": 164237696,
       "date": "2026-12-22",
       "name": "Corrida f\u00e1cil + core",
@@ -1197,6 +1302,19 @@
       "workout_summary": null,
       "has_terrain": false,
       "description_preview": "Warmup\n- 5m Z1 pace\nMain"
+    },
+    {
+      "id": 166645700,
+      "date": "2026-12-22",
+      "name": "Esta\u00e7\u00f5es Hyrox + corrida curta",
+      "type": "NOTE",
+      "sport_type": null,
+      "planned_tss": null,
+      "duration_hours": 0.0,
+      "duration_formatted": "0s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "Mais volume que a 15/12, a mesma intensidade controlada.\nAquecimento\n- 8 min de remo/SkiErg leve + mobilidade"
     },
     {
       "id": 164237697,
@@ -1212,6 +1330,19 @@
       "description_preview": "2-3 reps na reserva. Se estiveres cansado, repete as cargas da semana anterior.\nAquecimento\n- 8 min de mobilidade e cardio leve"
     },
     {
+      "id": 166645702,
+      "date": "2026-12-24",
+      "name": "Corrida Z2 + acelera\u00e7\u00f5es",
+      "type": "NOTE",
+      "sport_type": null,
+      "planned_tss": null,
+      "duration_hours": 0.0,
+      "duration_formatted": "0s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "Principal\n- Corrida \u2014 30 min \u2014 Z2, FC 135-150\nAcelera\u00e7\u00f5es \u00b7 8 rondas"
+    },
+    {
       "id": 164237698,
       "date": "2026-12-26",
       "name": "Esta\u00e7\u00f5es Hyrox + corrida leve",
@@ -1223,6 +1354,32 @@
       "workout_summary": null,
       "has_terrain": false,
       "description_preview": "Ritmo controlado do in\u00edcio ao fim.\nAquecimento\n- 8 min de cardio leve e mobilidade"
+    },
+    {
+      "id": 166645704,
+      "date": "2026-12-26",
+      "name": "For\u00e7a corpo inteiro B",
+      "type": "NOTE",
+      "sport_type": null,
+      "planned_tss": null,
+      "duration_hours": 0.0,
+      "duration_formatted": "0s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "Se 12/12 saiu f\u00e1cil (esfor\u00e7o \u22646), sobe ~2,5-5 kg no hip thrust e na puxada.\nAquecimento\n- 8 min de mobilidade + 2 s\u00e9ries leves de hip thrust"
+    },
+    {
+      "id": 166645706,
+      "date": "2026-12-27",
+      "name": "Corrida Z2 longa",
+      "type": "NOTE",
+      "sport_type": null,
+      "planned_tss": null,
+      "duration_hours": 0.0,
+      "duration_formatted": "0s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "Fim do bloco. Se cumpriste os crit\u00e9rios, os intervalos entram a partir de 31/12.\nPrincipal\n- Corrida \u2014 40 min \u2014 Z2, FC 135-150"
     },
     {
       "id": 164237700,
@@ -1255,7 +1412,7 @@
     "success": 2,
     "patternA": 2,
     "patternB": 0,
-    "bail_no_workout_doc": 6,
+    "bail_no_workout_doc": 18,
     "bail_no_match": 2
   },
   "weekly_summary": {
@@ -1264,7 +1421,7 @@
     "total_tss": 94,
     "activities_count": 4,
     "avg_hrv": null,
-    "avg_resting_hr": 86.0
+    "avg_resting_hr": 80.6
   },
   "race_calendar": {
     "next_race": null,
