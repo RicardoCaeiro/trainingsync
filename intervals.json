@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:38:05.206409",
+  "generated_at": "2026-12-11T00:41:30.277210",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
@@ -57,6 +57,34 @@
           "avg_hr": 167,
           "max_hr": 167,
           "avg_cadence": 80.666664,
+          "zone": 3
+        }
+      ]
+    },
+    {
+      "activity_id": "i220855466",
+      "date": "2026-12-10",
+      "type": "Run",
+      "name": "Oeiras Corrida",
+      "interval_summary": [
+        "1x 27m7s 153bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "1627s@153bpm82rpm",
+          "duration_secs": 1627,
+          "avg_hr": 153,
+          "max_hr": 170,
+          "avg_cadence": 81.844376,
+          "zone": 2
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1,
+          "avg_hr": 164,
+          "max_hr": 164,
+          "avg_cadence": 79.0,
           "zone": 3
         }
       ]
