@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-11T00:41:30.700086",
+    "last_updated": "2026-12-11T15:49:16.004214",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.112"
@@ -124,7 +124,7 @@
       "rhr": {
         "status": "unavailable",
         "value": null,
-        "baseline_7d": 81,
+        "baseline_7d": 73.4,
         "delta_bpm": null
       },
       "sleep": {
@@ -247,7 +247,7 @@
           "unit": "kg"
         }
       },
-      "resting_hr": 112,
+      "resting_hr": 74,
       "hrv": null,
       "sleep_quality": null,
       "sleep_hours": null,
@@ -284,9 +284,9 @@
     "recovery_index": null,
     "recovery_index_yesterday": null,
     "hrv_baseline_7d": null,
-    "rhr_baseline_7d": 81,
+    "rhr_baseline_7d": 73.4,
     "hrv_baseline_28d": null,
-    "rhr_baseline_28d": 87.1,
+    "rhr_baseline_28d": 82.9,
     "latest_hrv": null,
     "latest_rhr": null,
     "acwr": 3.24,
@@ -506,7 +506,7 @@
     "p_max": 272,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-11T00:41:30.699261",
+    "calculation_timestamp": "2026-12-11T15:49:16.003635",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 5,
@@ -1147,7 +1147,7 @@
       "display": {
         "weight": null
       },
-      "resting_hr": 112,
+      "resting_hr": 74,
       "hrv_rmssd": null,
       "hrv_sdnn": null,
       "sleep_hours": null,
@@ -1173,7 +1173,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 4667,
+      "steps": 5134,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -1501,7 +1501,7 @@
     "total_tss": 89,
     "activities_count": 4,
     "avg_hrv": null,
-    "avg_resting_hr": 81.0
+    "avg_resting_hr": 73.4
   },
   "race_calendar": {
     "next_race": null,
