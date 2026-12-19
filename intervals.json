@@ -1,38 +1,10 @@
 {
-  "generated_at": "2026-12-18T22:26:52.114213",
+  "generated_at": "2026-12-19T01:30:59.075563",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
-    {
-      "activity_id": "i218076797",
-      "date": "2026-12-04",
-      "type": "Run",
-      "name": "Corrida",
-      "interval_summary": [
-        "1x 25m55s 155bpm"
-      ],
-      "intervals": [
-        {
-          "type": "WORK",
-          "label": "1555s@155bpm81rpm",
-          "duration_secs": 1555,
-          "avg_hr": 155,
-          "max_hr": 174,
-          "avg_cadence": 81.21865,
-          "zone": 2
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 1,
-          "avg_hr": 160,
-          "max_hr": 160,
-          "avg_cadence": 54.0,
-          "zone": 2
-        }
-      ]
-    },
     {
       "activity_id": "i219409751",
       "date": "2026-12-07",
