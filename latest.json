@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-24T21:35:57.762003",
+    "last_updated": "2026-12-25T01:50:39.918668",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.112"
@@ -133,7 +133,7 @@
       },
       "tsb": {
         "status": "green",
-        "value": -8.3
+        "value": -6.9
       }
     },
     "signal_summary": {
@@ -156,7 +156,7 @@
   "history": {
     "available": true,
     "last_generated": "2026-12-07",
-    "age_days": 17,
+    "age_days": 18,
     "total_months": 35,
     "history_confidence": "high"
   },
@@ -194,15 +194,15 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 3.32,
-      "atl": 11.66,
-      "tsb": -8.34,
-      "ramp_rate": 0.01,
-      "fitness_source": "Decayed from yesterday (today's planned workouts not yet completed)"
+      "ctl": 3.24,
+      "atl": 10.1,
+      "tsb": -6.86,
+      "ramp_rate": -0.59,
+      "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
     "thresholds": {
-      "eftp": 84.3,
-      "w_prime": 7033,
+      "eftp": 84.2,
+      "w_prime": 7026,
       "w_prime_kj": 7.0,
       "p_max": 271,
       "vo2max": null,
@@ -400,12 +400,12 @@
       "power_curve_delta": {
         "window_days": 28,
         "current_window": {
-          "start": "2026-11-27",
-          "end": "2026-12-24"
+          "start": "2026-11-28",
+          "end": "2026-12-25"
         },
         "previous_window": {
-          "start": "2026-10-30",
-          "end": "2026-11-26"
+          "start": "2026-10-31",
+          "end": "2026-11-27"
         },
         "anchors": null,
         "rotation_index": null,
@@ -414,12 +414,12 @@
       "hr_curve_delta": {
         "window_days": 28,
         "current_window": {
-          "start": "2026-11-27",
-          "end": "2026-12-24"
+          "start": "2026-11-28",
+          "end": "2026-12-25"
         },
         "previous_window": {
-          "start": "2026-10-30",
-          "end": "2026-11-26"
+          "start": "2026-10-31",
+          "end": "2026-11-27"
         },
         "anchors": null,
         "rotation_index": null,
@@ -429,8 +429,8 @@
         "note": "No sustainability data available.",
         "window": {
           "days": 42,
-          "start": "2026-11-13",
-          "end": "2026-12-24"
+          "start": "2026-11-14",
+          "end": "2026-12-25"
         }
       },
       "dfa_a1_profile": null
@@ -465,7 +465,7 @@
           "current_week_hard_days_total": 1,
           "race_proximity": null,
           "next_week_load": null,
-          "plan_coverage_current_week": 1.67,
+          "plan_coverage_current_week": 1.0,
           "plan_coverage_next_week": 0.67
         },
         "data_quality": "good",
@@ -493,13 +493,13 @@
       "benchmark_percentage": null,
       "seasonal_expected": null
     },
-    "eftp": 84.3,
-    "w_prime": 7033,
+    "eftp": 84.2,
+    "w_prime": 7026,
     "w_prime_kj": 7.0,
     "p_max": 271,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-24T21:35:57.761223",
+    "calculation_timestamp": "2026-12-25T01:50:39.917844",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 1,
@@ -692,10 +692,7 @@
       "has_intervals": true,
       "has_dfa": false,
       "terrain_status": "no_gps",
-      "weather_status": "unavailable",
-      "chat_notes": [
-        "(esfor\u00e7o percebido 4/10)"
-      ]
+      "weather_status": "unavailable"
     },
     {
       "id": "i222882129",
@@ -951,7 +948,7 @@
           "z7_time": 0
         }
       },
-      "has_intervals": true,
+      "has_intervals": false,
       "has_dfa": false,
       "terrain_summary": {
         "source": "activity_streams",
@@ -1287,48 +1284,6 @@
   ],
   "wellness_data": [
     {
-      "date": "2026-12-18",
-      "weight_kg": null,
-      "display": {
-        "weight": null
-      },
-      "resting_hr": null,
-      "hrv_rmssd": null,
-      "hrv_sdnn": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
-      "sleep_quality": null,
-      "sleep_score": null,
-      "mental_energy": null,
-      "avg_sleeping_hr": null,
-      "vo2max": null,
-      "fatigue": null,
-      "soreness": null,
-      "stress": null,
-      "mood": null,
-      "motivation": null,
-      "injury": null,
-      "hydration": null,
-      "spO2": null,
-      "blood_glucose": null,
-      "systolic": null,
-      "diastolic": null,
-      "baevsky_si": null,
-      "lactate": null,
-      "respiration": null,
-      "body_fat_pct": null,
-      "abdomen_cm": null,
-      "steps": null,
-      "hydration_volume_l": null,
-      "kcal_consumed": null,
-      "carbohydrates_g": null,
-      "protein_g": null,
-      "fat_g": null,
-      "menstrual_phase": null,
-      "menstrual_phase_predicted": null,
-      "readiness": null
-    },
-    {
       "date": "2026-12-19",
       "weight_kg": null,
       "display": {
@@ -1579,35 +1534,51 @@
       "menstrual_phase": null,
       "menstrual_phase_predicted": null,
       "readiness": null
+    },
+    {
+      "date": "2026-12-25",
+      "weight_kg": null,
+      "display": {
+        "weight": null
+      },
+      "resting_hr": null,
+      "hrv_rmssd": null,
+      "hrv_sdnn": null,
+      "sleep_hours": null,
+      "sleep_formatted": null,
+      "sleep_quality": null,
+      "sleep_score": null,
+      "mental_energy": null,
+      "avg_sleeping_hr": null,
+      "vo2max": null,
+      "fatigue": null,
+      "soreness": null,
+      "stress": null,
+      "mood": null,
+      "motivation": null,
+      "injury": null,
+      "hydration": null,
+      "spO2": null,
+      "blood_glucose": null,
+      "systolic": null,
+      "diastolic": null,
+      "baevsky_si": null,
+      "lactate": null,
+      "respiration": null,
+      "body_fat_pct": null,
+      "abdomen_cm": null,
+      "steps": null,
+      "hydration_volume_l": null,
+      "kcal_consumed": null,
+      "carbohydrates_g": null,
+      "protein_g": null,
+      "fat_g": null,
+      "menstrual_phase": null,
+      "menstrual_phase_predicted": null,
+      "readiness": null
     }
   ],
   "planned_workouts": [
-    {
-      "id": 164237697,
-      "date": "2026-12-24",
-      "name": "For\u00e7a B (progress\u00e3o leve)",
-      "type": "WORKOUT",
-      "sport_type": "Workout",
-      "planned_tss": null,
-      "duration_hours": 0.92,
-      "duration_formatted": "55m",
-      "workout_summary": null,
-      "has_terrain": false,
-      "description": "2-3 reps na reserva. Se estiveres cansado, repete as cargas da semana anterior.\n\nAquecimento\n- 8 min de mobilidade e cardio leve\n\nPrincipal\n- Afundos \u2014 4\u00d78 \u2014 por perna\n- Press de ombros \u2014 3\u00d710\n- Puxada na polia \u2014 3\u00d710\n- Hip thrust \u2014 4\u00d712\n- Prancha com toque no ombro \u2014 3\u00d710"
-    },
-    {
-      "id": 166645702,
-      "date": "2026-12-24",
-      "name": "Corrida Z2 + acelera\u00e7\u00f5es",
-      "type": "NOTE",
-      "sport_type": null,
-      "planned_tss": null,
-      "duration_hours": 0.0,
-      "duration_formatted": "0s",
-      "workout_summary": null,
-      "has_terrain": false,
-      "description": "Principal\n- Corrida \u2014 30 min \u2014 Z2, FC 135-150\n\nAcelera\u00e7\u00f5es \u00b7 8 rondas\n- Corrida \u2014 8\u00d720 s \u2014 r\u00e1pido controlado\n- 75 s a caminhar"
-    },
     {
       "id": 164237698,
       "date": "2026-12-26",
@@ -1679,7 +1650,7 @@
     "success": 1,
     "patternA": 1,
     "patternB": 0,
-    "bail_no_workout_doc": 6,
+    "bail_no_workout_doc": 4,
     "bail_no_match": 0
   },
   "weekly_summary": {
