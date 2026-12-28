@@ -62,15 +62,15 @@
       "menstrual": "menstrual_phase and menstrual_phase_predicted are not on the 1-4 scale. Values: PERIOD, FOLLICULAR, OVULATION, LUTEAL, etc."
     },
     "quick_stats": {
-      "total_training_hours": 0.81,
-      "total_training_formatted": "48m",
-      "total_activities": 1,
-      "total_tss": 52
+      "total_training_hours": 1.61,
+      "total_training_formatted": "1h36m",
+      "total_activities": 2,
+      "total_tss": 86
     }
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-28T11:26:01.701446",
+    "last_updated": "2026-12-28T21:38:27.335102",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.112"
@@ -100,10 +100,20 @@
     "years_on_platform": 0
   },
   "athlete_notes": null,
-  "alerts": [],
+  "alerts": [
+    {
+      "metric": "acwr",
+      "value": 1.3,
+      "severity": "warning",
+      "threshold": "1.3",
+      "context": "ACWR 1.3 at edge of optimal range. Monitor closely. Alarm at 1.35.",
+      "persistence_days": null,
+      "tier": 2
+    }
+  ],
   "readiness_decision": {
-    "recommendation": "go",
-    "priority": 3,
+    "recommendation": "modify",
+    "priority": 1,
     "signals": {
       "hrv": {
         "status": "unavailable",
@@ -112,10 +122,10 @@
         "delta_pct": null
       },
       "rhr": {
-        "status": "unavailable",
-        "value": null,
-        "baseline_7d": 87,
-        "delta_bpm": null
+        "status": "green",
+        "value": 91,
+        "baseline_7d": 89,
+        "delta_bpm": 2
       },
       "sleep": {
         "status": "unavailable",
@@ -123,24 +133,20 @@
         "quality": null
       },
       "acwr": {
-        "status": "green",
-        "value": 0.9
+        "status": "amber",
+        "value": 1.3
       },
       "ri": {
         "status": "unavailable",
         "value": null,
         "value_yesterday": null
-      },
-      "tsb": {
-        "status": "green",
-        "value": -3.6
       }
     },
     "signal_summary": {
-      "green": 2,
-      "amber": 0,
+      "green": 1,
+      "amber": 1,
       "red": 0,
-      "unavailable": 4
+      "unavailable": 3
     },
     "phase_context": {
       "phase": "Base",
@@ -149,8 +155,17 @@
       "modifier_applied": "default"
     },
     "race_week_defers": false,
-    "modification": null,
-    "reason": "P3 green light. 2 green, 0 amber (threshold 2), 0 red. Note: 4 signals unavailable \u2014 limited data.",
+    "modification": {
+      "triggers": [
+        "acwr"
+      ],
+      "suggested_adjustments": {
+        "intensity": "reduce",
+        "volume": "reduce",
+        "cap_zone": "Z2"
+      }
+    },
+    "reason": "P1 acute overload (modify). ACWR 1.3 >= 1.3.",
     "alarm_refs": []
   },
   "history": {
@@ -163,13 +178,13 @@
   "summary": {
     "period_description": "Last 7 days of training (including today)",
     "note": "Duration calculated from API moving_time field.",
-    "total_duration_decimal_hours": 0.81,
-    "total_activities": 1,
+    "total_duration_decimal_hours": 1.61,
+    "total_activities": 2,
     "by_activity_type": {
       "WeightTraining": {
-        "duration_decimal_hours": 0.81,
-        "count": 1,
-        "tss": 52,
+        "duration_decimal_hours": 1.61,
+        "count": 2,
+        "tss": 86,
         "distance_km": 0.0,
         "display": {
           "distance": {
@@ -183,8 +198,8 @@
   "current_status": {
     "fitness": {
       "ctl": 3.02,
-      "atl": 6.58,
-      "tsb": -3.56,
+      "atl": 11.11,
+      "tsb": -8.09,
       "ramp_rate": -0.55,
       "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
@@ -229,7 +244,7 @@
           "unit": "kg"
         }
       },
-      "resting_hr": 87,
+      "resting_hr": 91,
       "hrv": null,
       "sleep_quality": null,
       "sleep_hours": null,
@@ -251,7 +266,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": null,
+      "steps": 2261,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -266,82 +281,82 @@
     "recovery_index": null,
     "recovery_index_yesterday": null,
     "hrv_baseline_7d": null,
-    "rhr_baseline_7d": 87,
+    "rhr_baseline_7d": 89,
     "hrv_baseline_28d": null,
-    "rhr_baseline_28d": 79.2,
+    "rhr_baseline_28d": 80.2,
     "latest_hrv": null,
-    "latest_rhr": null,
-    "acwr": 0.9,
-    "acwr_interpretation": "optimal",
-    "monotony": 0.38,
+    "latest_rhr": 91,
+    "acwr": 1.3,
+    "acwr_interpretation": "caution",
+    "monotony": 0.57,
     "monotony_interpretation": "normal",
     "primary_sport": "strength",
     "primary_sport_monotony": null,
-    "primary_sport_tss_7d": 52.0,
-    "effective_monotony": 0.38,
+    "primary_sport_tss_7d": 86.0,
+    "effective_monotony": 0.57,
     "multi_sport_detected": false,
-    "strain": 20.0,
-    "stress_tolerance": 0.5,
+    "strain": 49.0,
+    "stress_tolerance": 0.9,
     "load_recovery_ratio": null,
-    "tss_7d_total": 52.0,
-    "tss_28d_total": 230.0,
+    "tss_7d_total": 86.0,
+    "tss_28d_total": 264.0,
     "zone_distribution_7d": {
-      "z1_hours": 0.22,
-      "z2_hours": 0.14,
-      "z3_hours": 0.23,
+      "z1_hours": 0.77,
+      "z2_hours": 0.31,
+      "z3_hours": 0.29,
       "z4_plus_hours": 0.23,
-      "total_hours": 0.81,
+      "total_hours": 1.61,
       "zone_basis": "hr"
     },
-    "grey_zone_percentage": 28.5,
+    "grey_zone_percentage": 18.3,
     "grey_zone_note": "Gray Zone % (Z3/tempo) - minimize in polarized training",
-    "quality_intensity_percentage": 27.9,
+    "quality_intensity_percentage": 14.6,
     "quality_intensity_note": "Quality Intensity % (Z4+/threshold+) - target ~20% in polarized training",
-    "easy_time_ratio": 0.44,
+    "easy_time_ratio": 0.67,
     "easy_time_ratio_note": "Easy time (Z1+Z2) / Total - target ~80% in polarized training",
     "hard_days_this_week": 0,
     "hard_days_note": "Power ladder: z3+ >= 30min, z4+ >= 10min, z5+ >= 5min, z6+ >= 2min, z7 >= 1min. HR fallback (when no power): z4+ >= 10min, z5+ >= 5min. Per Seiler 3-zone model + Foster. HR-based days flagged with intensity_basis: hr",
     "seiler_tid_7d": {
-      "z1_seconds": 1276,
-      "z2_seconds": 835,
-      "z3_seconds": 817,
-      "z1_pct": 43.6,
-      "z2_pct": 28.5,
-      "z3_pct": 27.9,
+      "z1_seconds": 3895,
+      "z2_seconds": 1060,
+      "z3_seconds": 846,
+      "z1_pct": 67.1,
+      "z2_pct": 18.3,
+      "z3_pct": 14.6,
       "polarization_index": null,
       "classification": "Pyramidal",
       "zone_basis": "hr"
     },
     "seiler_tid_7d_primary": {
-      "z1_seconds": 1276,
-      "z2_seconds": 835,
-      "z3_seconds": 817,
-      "z1_pct": 43.6,
-      "z2_pct": 28.5,
-      "z3_pct": 27.9,
+      "z1_seconds": 3895,
+      "z2_seconds": 1060,
+      "z3_seconds": 846,
+      "z1_pct": 67.1,
+      "z2_pct": 18.3,
+      "z3_pct": 14.6,
       "polarization_index": null,
       "classification": "Pyramidal",
       "zone_basis": "hr",
       "sport": "strength"
     },
     "seiler_tid_28d": {
-      "z1_seconds": 13902,
-      "z2_seconds": 2747,
-      "z3_seconds": 1532,
-      "z1_pct": 76.5,
-      "z2_pct": 15.1,
-      "z3_pct": 8.4,
+      "z1_seconds": 16521,
+      "z2_seconds": 2972,
+      "z3_seconds": 1561,
+      "z1_pct": 78.5,
+      "z2_pct": 14.1,
+      "z3_pct": 7.4,
       "polarization_index": null,
       "classification": "Pyramidal",
       "zone_basis": "hr"
     },
     "seiler_tid_28d_primary": {
-      "z1_seconds": 6038,
-      "z2_seconds": 1469,
-      "z3_seconds": 1159,
-      "z1_pct": 69.7,
-      "z2_pct": 17.0,
-      "z3_pct": 13.4,
+      "z1_seconds": 8657,
+      "z2_seconds": 1694,
+      "z3_seconds": 1188,
+      "z1_pct": 75.0,
+      "z2_pct": 14.7,
+      "z3_pct": 10.3,
       "polarization_index": null,
       "classification": "Pyramidal",
       "zone_basis": "hr",
@@ -437,7 +452,7 @@
     },
     "phase_detection": {
       "phase": "Base",
-      "confidence": "medium",
+      "confidence": "high",
       "reason_codes": [],
       "basis": {
         "stream_1": {
@@ -453,8 +468,8 @@
           "current_week_hard_days_total": 1,
           "race_proximity": null,
           "next_week_load": null,
-          "plan_coverage_current_week": 0.67,
-          "plan_coverage_next_week": 0.0
+          "plan_coverage_current_week": 2.0,
+          "plan_coverage_next_week": 1.33
         },
         "data_quality": "good",
         "stream_agreement": null
@@ -487,13 +502,13 @@
     "p_max": 270,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-28T11:26:01.700745",
+    "calculation_timestamp": "2026-12-28T21:38:27.334509",
     "data_quality": {
       "hrv_data_points": 0,
-      "rhr_data_points": 1,
-      "activities_7d": 1,
-      "activities_28d": 11,
-      "planned_workouts_7d": 7,
+      "rhr_data_points": 2,
+      "activities_7d": 2,
+      "activities_28d": 12,
+      "planned_workouts_7d": 8,
       "ftp_history_days": {
         "indoor": 0,
         "outdoor": 0
@@ -501,6 +516,66 @@
     }
   },
   "recent_activities": [
+    {
+      "id": "i229121837",
+      "date": "2026-12-28T20:40:02",
+      "type": "WeightTraining",
+      "name": "For\u00e7a A",
+      "duration_hours": 0.8,
+      "distance_km": 0.0,
+      "tss": 34,
+      "intensity_factor": 65.29413,
+      "avg_power": null,
+      "normalized_power": null,
+      "avg_hr": 144,
+      "max_hr": 173,
+      "avg_cadence": null,
+      "avg_speed": null,
+      "avg_speed_unit": "KPH",
+      "max_speed": null,
+      "max_speed_unit": "KPH",
+      "avg_pace": null,
+      "avg_temp": 26.786285,
+      "avg_temp_unit": "C",
+      "weather": null,
+      "humidity": null,
+      "wind_speed": null,
+      "wind_speed_unit": "KMH",
+      "work_kj": null,
+      "calories": 536,
+      "carbs_used": null,
+      "carbs_ingested": null,
+      "variability_index": null,
+      "decoupling": null,
+      "efficiency_factor": null,
+      "hrrc": null,
+      "elevation_m": null,
+      "display": {
+        "distance": {
+          "value": 0.0,
+          "unit": "km"
+        },
+        "elevation": null,
+        "avg_speed": null,
+        "max_speed": null
+      },
+      "feel": null,
+      "rpe": null,
+      "effort_response": null,
+      "zone_distribution": {
+        "hr_zones": {
+          "z1_time": 1984,
+          "z2_time": 635,
+          "z3_time": 225,
+          "z4_time": 29,
+          "z5_time": 0,
+          "z6_time": 0,
+          "z7_time": 0
+        }
+      },
+      "has_intervals": false,
+      "has_dfa": false
+    },
     {
       "id": "i226706231",
       "date": "2026-12-23T06:40:05",
@@ -1529,7 +1604,7 @@
       "display": {
         "weight": null
       },
-      "resting_hr": null,
+      "resting_hr": 91,
       "hrv_rmssd": null,
       "hrv_sdnn": null,
       "sleep_hours": null,
@@ -1555,7 +1630,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": null,
+      "steps": 2261,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -1567,6 +1642,19 @@
     }
   ],
   "planned_workouts": [
+    {
+      "id": 174833828,
+      "date": "2026-12-28",
+      "name": "For\u00e7a A",
+      "type": "NOTE",
+      "sport_type": null,
+      "planned_tss": null,
+      "duration_hours": 0.0,
+      "duration_formatted": "0s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description": "Acaba cada s\u00e9rie com 2 a 3 repeti\u00e7\u00f5es de reserva.\n\nAquecimento\n- 5 min de cardio leve\n- Mobilidade de tornozelo e anca, 5 min, sem for\u00e7ar\n\nPrincipal\n- Goblet squat \u2014 3\u00d710 \u00b7 20 kg \u2014 Desce s\u00f3 at\u00e9 onde o calcanhar fica no ch\u00e3o\n- RDL \u2014 3\u00d710 \u00b7 45 kg\n- Remada com halteres \u2014 3\u00d712 \u00b7 16 kg\n- Flex\u00f5es \u2014 3\u00d710\n\nFinal\n- Farmer carry \u2014 3\u00d720 m \u00b7 64 kg \u2014 A mesma carga que registaste a 19 de dezembro\n- Prancha \u2014 2\u00d730 s"
+    },
     {
       "id": 164237700,
       "date": "2026-12-29",
@@ -1581,6 +1669,19 @@
       "description": "Warmup\n- 10m Z1 pace\n\nMain 5x\n- 3m Z3 pace\n- 2m Z1 pace\n\nCooldown\n- 8m Z1 pace"
     },
     {
+      "id": 174833830,
+      "date": "2026-12-30",
+      "name": "For\u00e7a B",
+      "type": "NOTE",
+      "sport_type": null,
+      "planned_tss": null,
+      "duration_hours": 0.0,
+      "duration_formatted": "0s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description": "O dead bug vem no in\u00edcio porque ficou por fazer da \u00faltima vez.\n\nAquecimento\n- 5 min de cardio leve e mobilidade de ombros e anca\n- Dead bug \u2014 2\u00d710\n\nPrincipal\n- Hip thrust \u2014 3\u00d710 \u00b7 45 kg\n- Press de ombros \u2014 3\u00d710 \u00b7 14 kg\n- Puxada na polia \u2014 3\u00d710 \u00b7 35 kg\n- Afundos \u2014 3\u00d78 \u00b7 10 kg \u2014 Por perna. Encurta a amplitude se o tornozelo incomodar\n\nFinal\n- Prancha lateral \u2014 2\u00d725 s \u2014 Cada lado\n- Equil\u00edbrio num p\u00e9: 2 x 30 s por lado"
+    },
+    {
       "id": 164237701,
       "date": "2026-12-31",
       "name": "For\u00e7a corpo inteiro (deload)",
@@ -1592,6 +1693,188 @@
       "workout_summary": null,
       "has_terrain": false,
       "description": "Semana de consolida\u00e7\u00e3o: metade do volume, cargas leves, foco na t\u00e9cnica.\n\nPrincipal\n- Goblet squat \u2014 2\u00d710 \u00b7 leve\n- Remada com halteres \u2014 2\u00d710\n- RDL \u2014 2\u00d710 \u00b7 leve\n- Afundos \u2014 2\u00d78 \u2014 por perna\n- Prancha \u2014 2\u00d730 s\n\nFinal\n- 20 min de mobilidade"
+    },
+    {
+      "id": 174833832,
+      "date": "2027-01-01",
+      "name": "Corrida Z2 \u2013 25 min",
+      "type": "NOTE",
+      "sport_type": null,
+      "planned_tss": null,
+      "duration_hours": 0.0,
+      "duration_formatted": "0s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description": "Tens de conseguir falar em frases completas. Se n\u00e3o conseguires, abranda ou caminha 1 min.\n\nAquecimento\n- 5 min a caminhar em passo r\u00e1pido\n\nPrincipal\n- Corrida \u2014 25 min \u2014 Z2, ritmo convers\u00e1vel. Ignora o ritmo por km\n\nRetorno \u00e0 calma\n- 5 min a caminhar"
+    },
+    {
+      "id": 174833834,
+      "date": "2027-01-02",
+      "name": "H\u00edbrido 1 \u2013 T\u00e9cnica das esta\u00e7\u00f5es",
+      "type": "NOTE",
+      "sport_type": null,
+      "planned_tss": null,
+      "duration_hours": 0.0,
+      "duration_formatted": "0s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description": "Esfor\u00e7o 6/10. O objetivo \u00e9 aprender os movimentos, n\u00e3o o tempo.\n\nAquecimento\n- 8 min de cardio leve e mobilidade\n\nCircuito \u00b7 3 rondas \u00b7 descanso 2 min\n- Corrida \u2014 3\u00d7400 m \u2014 Ritmo confort\u00e1vel\n- SkiErg \u2014 3\u00d7250 m\n- Sled push \u2014 3\u00d715 m \u00b7 leve\n- Wall balls \u2014 3\u00d710 \u00b7 leve\n\nRetorno \u00e0 calma\n- 5 min a caminhar e alongamentos leves"
+    },
+    {
+      "id": 174833836,
+      "date": "2027-01-04",
+      "name": "For\u00e7a A",
+      "type": "NOTE",
+      "sport_type": null,
+      "planned_tss": null,
+      "duration_hours": 0.0,
+      "duration_formatted": "0s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description": "S\u00f3 sobes a carga se a semana passada saiu com boa t\u00e9cnica.\n\nAquecimento\n- 5 min de cardio leve\n- Mobilidade de tornozelo e anca, 5 min, sem for\u00e7ar\n\nPrincipal\n- Goblet squat \u2014 3\u00d712 \u00b7 20 kg\n- RDL \u2014 3\u00d710 \u00b7 47.5 kg\n- Remada com halteres \u2014 3\u00d78 \u00b7 18 kg\n- Flex\u00f5es \u2014 3\u00d711\n\nFinal\n- Farmer carry \u2014 3\u00d725 m \u00b7 64 kg\n- Prancha \u2014 3\u00d730 s"
+    },
+    {
+      "id": 174833837,
+      "date": "2027-01-06",
+      "name": "For\u00e7a B",
+      "type": "NOTE",
+      "sport_type": null,
+      "planned_tss": null,
+      "duration_hours": 0.0,
+      "duration_formatted": "0s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "Aquecimento\n- 5 min de cardio leve e mobilidade de ombros e anca\n- Dead bug \u2014 2\u00d712"
+    },
+    {
+      "id": 174833838,
+      "date": "2027-01-08",
+      "name": "Corrida Z2 \u2013 30 min",
+      "type": "NOTE",
+      "sport_type": null,
+      "planned_tss": null,
+      "duration_hours": 0.0,
+      "duration_formatted": "0s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "Mais tempo, n\u00e3o mais velocidade. Caminhar 1 min para baixar a FC conta como treino bem feito.\nAquecimento\n- 5 min a caminhar em passo r\u00e1pido"
+    },
+    {
+      "id": 174833839,
+      "date": "2027-01-09",
+      "name": "H\u00edbrido 2 \u2013 Puxar e carregar",
+      "type": "NOTE",
+      "sport_type": null,
+      "planned_tss": null,
+      "duration_hours": 0.0,
+      "duration_formatted": "0s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "Esfor\u00e7o 6 a 7/10. Mant\u00e9m o mesmo ritmo da primeira \u00e0 \u00faltima ronda.\nAquecimento\n- 8 min de cardio leve e mobilidade"
+    },
+    {
+      "id": 174833840,
+      "date": "2027-01-11",
+      "name": "For\u00e7a A \u2013 Semana de pico",
+      "type": "NOTE",
+      "sport_type": null,
+      "planned_tss": null,
+      "duration_hours": 0.0,
+      "duration_formatted": "0s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "A semana mais exigente do plano. Se dormiste mal ou est\u00e1s mo\u00eddo, repete as cargas da semana passada.\nAquecimento\n- 5 min de cardio leve"
+    },
+    {
+      "id": 174833842,
+      "date": "2027-01-13",
+      "name": "For\u00e7a B \u2013 Semana de pico",
+      "type": "NOTE",
+      "sport_type": null,
+      "planned_tss": null,
+      "duration_hours": 0.0,
+      "duration_formatted": "0s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "Aquecimento\n- 5 min de cardio leve e mobilidade de ombros e anca\n- Dead bug \u2014 3\u00d710"
+    },
+    {
+      "id": 174833845,
+      "date": "2027-01-15",
+      "name": "Corrida Z2 \u2013 35 min",
+      "type": "NOTE",
+      "sport_type": null,
+      "planned_tss": null,
+      "duration_hours": 0.0,
+      "duration_formatted": "0s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "A corrida mais longa do plano. Mant\u00e9m-na mesmo f\u00e1cil, porque amanh\u00e3 h\u00e1 h\u00edbrido.\nAquecimento\n- 5 min a caminhar em passo r\u00e1pido"
+    },
+    {
+      "id": 174833848,
+      "date": "2027-01-16",
+      "name": "H\u00edbrido 3 \u2013 Correr com as pernas cansadas",
+      "type": "NOTE",
+      "sport_type": null,
+      "planned_tss": null,
+      "duration_hours": 0.0,
+      "duration_formatted": "0s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "Esfor\u00e7o 7/10. Come\u00e7a mais devagar do que te apetece.\nAquecimento\n- 8 min de cardio leve e mobilidade"
+    },
+    {
+      "id": 174833850,
+      "date": "2027-01-18",
+      "name": "For\u00e7a A \u2013 Descarga",
+      "type": "NOTE",
+      "sport_type": null,
+      "planned_tss": null,
+      "duration_hours": 0.0,
+      "duration_formatted": "0s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "Semana leve de prop\u00f3sito. N\u00e3o acrescentes s\u00e9ries.\nAquecimento\n- 5 min de cardio leve"
+    },
+    {
+      "id": 174833852,
+      "date": "2027-01-20",
+      "name": "For\u00e7a B \u2013 Descarga",
+      "type": "NOTE",
+      "sport_type": null,
+      "planned_tss": null,
+      "duration_hours": 0.0,
+      "duration_formatted": "0s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "Deves sair do gin\u00e1sio com vontade de fazer mais.\nAquecimento\n- 5 min de cardio leve e mobilidade de ombros e anca"
+    },
+    {
+      "id": 174833854,
+      "date": "2027-01-22",
+      "name": "Corrida Z2 \u2013 20 min",
+      "type": "NOTE",
+      "sport_type": null,
+      "planned_tss": null,
+      "duration_hours": 0.0,
+      "duration_formatted": "0s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "Curta e f\u00e1cil, para chegares fresco ao teste de amanh\u00e3.\nAquecimento\n- 5 min a caminhar em passo r\u00e1pido"
+    },
+    {
+      "id": 174833857,
+      "date": "2027-01-23",
+      "name": "Teste \u2013 Mini Hyrox",
+      "type": "NOTE",
+      "sport_type": null,
+      "planned_tss": null,
+      "duration_hours": 0.0,
+      "duration_formatted": "0s",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description_preview": "Esfor\u00e7o 8/10, sem ir ao limite. Regista o tempo total e as cargas, porque servem de base ao pr\u00f3ximo plano.\nAquecimento\n- 10 min de cardio leve e mobilidade, com 2 passagens leves em cada esta\u00e7\u00e3o"
     }
   ],
   "workout_summary_stats": {
@@ -1599,16 +1882,16 @@
     "success": 1,
     "patternA": 1,
     "patternB": 0,
-    "bail_no_workout_doc": 1,
+    "bail_no_workout_doc": 17,
     "bail_no_match": 0
   },
   "weekly_summary": {
-    "total_training_hours": 0.81,
-    "total_training_formatted": "48m",
-    "total_tss": 52,
-    "activities_count": 1,
+    "total_training_hours": 1.61,
+    "total_training_formatted": "1h36m",
+    "total_tss": 86,
+    "activities_count": 2,
     "avg_hrv": null,
-    "avg_resting_hr": 87.0
+    "avg_resting_hr": 89.0
   },
   "race_calendar": {
     "next_race": null,
