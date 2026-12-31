@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-31T10:09:26.253499",
+    "last_updated": "2026-12-31T17:53:29.633508",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.112"
@@ -114,7 +114,7 @@
       "rhr": {
         "status": "unavailable",
         "value": null,
-        "baseline_7d": 91,
+        "baseline_7d": 85.5,
         "delta_bpm": null
       },
       "sleep": {
@@ -229,7 +229,7 @@
           "unit": "kg"
         }
       },
-      "resting_hr": 91,
+      "resting_hr": 80,
       "hrv": null,
       "sleep_quality": null,
       "sleep_hours": null,
@@ -251,7 +251,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": null,
+      "steps": 9,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -266,7 +266,7 @@
     "recovery_index": null,
     "recovery_index_yesterday": null,
     "hrv_baseline_7d": null,
-    "rhr_baseline_7d": 91,
+    "rhr_baseline_7d": 85.5,
     "hrv_baseline_28d": null,
     "rhr_baseline_28d": 79.5,
     "latest_hrv": null,
@@ -487,10 +487,10 @@
     "p_max": 269,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-31T10:09:26.252695",
+    "calculation_timestamp": "2026-12-31T17:53:29.632369",
     "data_quality": {
       "hrv_data_points": 0,
-      "rhr_data_points": 1,
+      "rhr_data_points": 2,
       "activities_7d": 1,
       "activities_28d": 12,
       "planned_workouts_7d": 7,
@@ -1505,7 +1505,7 @@
       "display": {
         "weight": null
       },
-      "resting_hr": null,
+      "resting_hr": 80,
       "hrv_rmssd": null,
       "hrv_sdnn": null,
       "sleep_hours": null,
@@ -1615,7 +1615,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": null,
+      "steps": 9,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -1837,7 +1837,7 @@
     "total_tss": 34,
     "activities_count": 1,
     "avg_hrv": null,
-    "avg_resting_hr": 91.0
+    "avg_resting_hr": 85.5
   },
   "race_calendar": {
     "next_race": null,
